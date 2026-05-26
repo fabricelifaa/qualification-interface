@@ -62,7 +62,7 @@ async function submitDescription() {
     console.log(data)
 
     if (!data || typeof data.output !== 'string') {
-      throw new Error('Réponse n8n invalide : le champ "output" est manquant.')
+      throw new Error('Réponse n8n invalide : une erreur s\'est produite.')
     }
 
     outputResult.value = data.output
