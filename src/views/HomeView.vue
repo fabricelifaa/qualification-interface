@@ -59,7 +59,6 @@ async function submitDescription() {
     }
 
     const data = await response.json()
-    console.log(data)
 
     if (!data || typeof data.output !== 'string') {
       throw new Error('Réponse n8n invalide : une erreur s\'est produite.')
